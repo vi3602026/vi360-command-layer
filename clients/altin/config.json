@@ -1,0 +1,41 @@
+{
+  "client": "Altin Biosciences",
+  "email_accounts": [
+    "info@altinbiosciences.com",
+    "suemckinney@altinbiosciences.com"
+  ],
+  "max_results": 20,
+  "priority_keywords": [
+    "funding",
+    "investment",
+    "partnership",
+    "clinical trial",
+    "regulatory",
+    "FDA",
+    "grant",
+    "contract",
+    "urgent",
+    "meeting request"
+  ],
+  "priority_senders": [],
+  "ignore_keywords": [
+    "unsubscribe",
+    "newsletter",
+    "no-reply",
+    "promo",
+    "discount",
+    "sale"
+  ],
+  "ignore_senders": [
+    "noreply@",
+    "no-reply@",
+    "mailer-daemon@"
+  ],
+  "contact_types": {
+    "investor": ["capital", "ventures", "fund", "partners", "equity", "vc", "invest"],
+    "pharma": ["pharma", "biosciences", "biotech", "therapeutics", "labs", "genomics"],
+    "regulatory": ["fda", "ema", "cdc", "nih", "regulatory", "compliance"],
+    "media": ["press", "media", "journalist", "reporter", "news", "magazine"],
+    "vendor": ["solutions", "services", "supply", "logistics", "tech", "software"]
+  }
+}
